@@ -1,0 +1,501 @@
+rank,mal_id,title_english,title_japanese,type,source,episodes,score,start_date,end_date
+1,52991,Sousou no Frieren,葬送のフリーレン,TV,Manga,28.0,9.3,2023-09-29T00:00:00+00:00,2024-03-22T00:00:00+00:00
+2,5114,Fullmetal Alchemist: Brotherhood,鋼の錬金術師 FULLMETAL ALCHEMIST,TV,Manga,64.0,9.1,2009-04-05T00:00:00+00:00,2010-07-04T00:00:00+00:00
+3,9253,Steins;Gate,STEINS;GATE,TV,Visual novel,24.0,9.07,2011-04-06T00:00:00+00:00,2011-09-14T00:00:00+00:00
+4,38524,Shingeki no Kyojin Season 3 Part 2,進撃の巨人 Season3 Part.2,TV,Manga,10.0,9.05,2019-04-29T00:00:00+00:00,2019-07-01T00:00:00+00:00
+5,28977,Gintama°,銀魂°,TV,Manga,51.0,9.05,2015-04-08T00:00:00+00:00,2016-03-30T00:00:00+00:00
+6,39486,Gintama: The Final,銀魂 THE FINAL,Movie,Manga,1.0,9.05,2021-01-08T00:00:00+00:00,
+7,60022,One Piece Fan Letter,ONE PIECE FAN LETTER,TV Special,Light novel,1.0,9.04,2024-10-20T00:00:00+00:00,
+8,11061,Hunter x Hunter (2011),HUNTER×HUNTER（ハンター×ハンター）,TV,Manga,148.0,9.03,2011-10-02T00:00:00+00:00,2014-09-24T00:00:00+00:00
+9,9969,Gintama',銀魂',TV,Manga,51.0,9.02,2011-04-04T00:00:00+00:00,2012-03-26T00:00:00+00:00
+10,15417,Gintama': Enchousen,銀魂' 延長戦,TV,Manga,13.0,9.02,2012-10-04T00:00:00+00:00,2013-03-28T00:00:00+00:00
+11,820,Ginga Eiyuu Densetsu,銀河英雄伝説,OVA,Novel,110.0,9.02,1988-01-08T00:00:00+00:00,1997-03-17T00:00:00+00:00
+12,41467,Bleach: Sennen Kessen-hen,BLEACH 千年血戦篇,TV,Manga,13.0,8.99,2022-10-11T00:00:00+00:00,2022-12-27T00:00:00+00:00
+13,34096,Gintama.,銀魂。,TV,Manga,12.0,8.98,2017-01-09T00:00:00+00:00,2017-03-27T00:00:00+00:00
+14,43608,Kaguya-sama wa Kokurasetai: Ultra Romantic,かぐや様は告らせたい-ウルトラロマンティック-,TV,Manga,13.0,8.97,2022-04-09T00:00:00+00:00,2022-06-25T00:00:00+00:00
+15,42938,Fruits Basket: The Final,フルーツバスケット The Final,TV,Manga,13.0,8.95,2021-04-06T00:00:00+00:00,2021-06-29T00:00:00+00:00
+16,4181,Clannad: After Story,CLANNAD〜AFTER STORY〜 クラナド アフターストーリー,TV,Visual novel,24.0,8.93,2008-10-03T00:00:00+00:00,2009-03-27T00:00:00+00:00
+17,918,Gintama,銀魂,TV,Manga,201.0,8.93,2006-04-04T00:00:00+00:00,2010-03-25T00:00:00+00:00
+18,28851,Koe no Katachi,聲の形,Movie,Manga,1.0,8.93,2016-09-17T00:00:00+00:00,
+19,60489,Takopii no Genzai,タコピーの原罪,ONA,Manga,6.0,8.92,2025-06-28T00:00:00+00:00,2025-08-02T00:00:00+00:00
+20,58514,Kusuriya no Hitorigoto 2nd Season,薬屋のひとりごと 第2期,TV,Light novel,24.0,8.92,2025-01-10T00:00:00+00:00,2025-07-04T00:00:00+00:00
+21,2904,Code Geass: Hangyaku no Lelouch R2,コードギアス 反逆のルルーシュ R2,TV,Original,25.0,8.91,2008-04-06T00:00:00+00:00,2008-09-28T00:00:00+00:00
+22,35180,3-gatsu no Lion 2nd Season,3月のライオン 第2シリーズ,TV,Manga,22.0,8.9,2017-10-14T00:00:00+00:00,2018-03-31T00:00:00+00:00
+23,15335,Gintama Movie 2: Kanketsu-hen - Yorozuya yo Eien Nare,劇場版 銀魂 完結篇 万事屋よ永遠なれ,Movie,Manga,1.0,8.9,2013-07-06T00:00:00+00:00,
+24,19,Monster,モンスター,TV,Manga,74.0,8.89,2004-04-07T00:00:00+00:00,2005-09-28T00:00:00+00:00
+25,37491,Gintama. Shirogane no Tamashii-hen - Kouhan-sen,銀魂. 銀ノ魂篇 後半戦,TV,Manga,14.0,8.88,2018-07-09T00:00:00+00:00,2018-10-08T00:00:00+00:00
+26,54492,Kusuriya no Hitorigoto,薬屋のひとりごと,TV,Light novel,24.0,8.87,2023-10-22T00:00:00+00:00,2024-03-24T00:00:00+00:00
+27,51535,Shingeki no Kyojin: The Final Season - Kanketsu-hen,進撃の巨人 The Final Season完結編,TV Special,Manga,2.0,8.86,2023-03-04T00:00:00+00:00,2023-11-05T00:00:00+00:00
+28,35247,Owarimonogatari 2nd Season,終物語,TV Special,Light novel,7.0,8.86,2017-08-12T00:00:00+00:00,2017-08-13T00:00:00+00:00
+29,37987,Violet Evergarden Movie,劇場版 ヴァイオレット・エヴァーガーデン,Movie,Light novel,1.0,8.84,2020-09-18T00:00:00+00:00,
+30,59571,Shingeki no Kyojin Movie: Kanketsu-hen - The Last Attack,劇場版 進撃の巨人 完結編 THE LAST ATTACK,Movie,Manga,1.0,8.83,2024-11-08T00:00:00+00:00,
+31,40682,Kingdom 3rd Season,キングダム 第3シリーズ,TV,Manga,26.0,8.83,2020-04-06T00:00:00+00:00,2021-10-17T00:00:00+00:00
+32,32281,Kimi no Na wa.,君の名は。,Movie,Original,1.0,8.83,2016-08-26T00:00:00+00:00,
+33,49387,Vinland Saga Season 2,ヴィンランド・サガ SEASON2,TV,Manga,24.0,8.81,2023-01-10T00:00:00+00:00,2023-06-20T00:00:00+00:00
+34,36838,Gintama. Shirogane no Tamashii-hen,銀魂. 銀ノ魂篇,TV,Manga,12.0,8.81,2018-01-08T00:00:00+00:00,2018-03-26T00:00:00+00:00
+35,37510,Mob Psycho 100 II,モブサイコ100 II,TV,Web manga,13.0,8.78,2019-01-07T00:00:00+00:00,2019-04-01T00:00:00+00:00
+36,31758,Kizumonogatari III: Reiketsu-hen,傷物語〈Ⅲ冷血篇〉,Movie,Light novel,1.0,8.78,2017-01-06T00:00:00+00:00,
+37,40028,Shingeki no Kyojin: The Final Season,進撃の巨人 The Final Season,TV,Manga,16.0,8.78,2020-12-07T00:00:00+00:00,2021-03-29T00:00:00+00:00
+38,263,Hajime no Ippo,はじめの一歩 THE FIGHTING!,TV,Manga,75.0,8.78,2000-10-04T00:00:00+00:00,2002-03-27T00:00:00+00:00
+39,55255,Alien Stage,ALIEN STAGE (에일리언스테이지),Music,Music,12.0,8.77,2022-09-07T00:00:00+00:00,2025-06-27T00:00:00+00:00
+40,32935,Haikyuu!! Karasuno Koukou vs. Shiratorizawa Gakuen Koukou,ハイキュー!! 烏野高校 VS 白鳥沢学園高校,TV,Manga,10.0,8.77,2016-10-08T00:00:00+00:00,2016-12-10T00:00:00+00:00
+41,37521,Vinland Saga,ヴィンランド・サガ,TV,Manga,24.0,8.77,2019-07-08T00:00:00+00:00,2019-12-30T00:00:00+00:00
+42,199,Sen to Chihiro no Kamikakushi,千と千尋の神隠し,Movie,Original,1.0,8.77,2001-07-20T00:00:00+00:00,
+43,2921,Ashita no Joe 2,あしたのジョー２,TV,Manga,47.0,8.76,1980-10-13T00:00:00+00:00,1981-08-31T00:00:00+00:00
+44,17074,Monogatari Series: Second Season,〈物語〉シリーズ セカンドシーズン,TV,Light novel,26.0,8.76,2013-07-07T00:00:00+00:00,2013-12-29T00:00:00+00:00
+45,48583,Shingeki no Kyojin: The Final Season Part 2,進撃の巨人 The Final Season Part 2,TV,Manga,12.0,8.76,2022-01-10T00:00:00+00:00,2022-04-04T00:00:00+00:00
+46,47917,Bocchi the Rock!,ぼっち・ざ・ろっく！,TV,4-koma manga,12.0,8.75,2022-10-09T00:00:00+00:00,2022-12-25T00:00:00+00:00
+47,1,Cowboy Bebop,カウボーイビバップ,TV,Original,26.0,8.75,1998-04-03T00:00:00+00:00,1999-04-24T00:00:00+00:00
+48,59845,Kaoru Hana wa Rin to Saku,薫る花は凛と咲く,TV,Web manga,13.0,8.74,2025-07-06T00:00:00+00:00,2025-09-28T00:00:00+00:00
+49,51009,Jujutsu Kaisen 2nd Season,呪術廻戦 懐玉・玉折／渋谷事変,TV,Manga,23.0,8.74,2023-07-06T00:00:00+00:00,2023-12-28T00:00:00+00:00
+50,55690,Boku no Kokoro no Yabai Yatsu 2nd Season,僕の心のヤバイやつ 第2期,TV,Manga,13.0,8.73,2024-01-07T00:00:00+00:00,2024-03-31T00:00:00+00:00
+51,52198,Kaguya-sama wa Kokurasetai: First Kiss wa Owaranai,かぐや様は告らせたい -ファーストキッスは終わらない-,Movie,Manga,1.0,8.73,2022-12-17T00:00:00+00:00,
+52,50160,Kingdom 4th Season,キングダム 第4シリーズ,TV,Manga,26.0,8.73,2022-04-10T00:00:00+00:00,2022-10-02T00:00:00+00:00
+53,21,One Piece,ONE PIECE,TV,Manga,,8.73,1999-10-20T00:00:00+00:00,
+54,59192,Kimetsu no Yaiba Movie: Mugen Jou-hen,劇場版 鬼滅の刃 無限城編,Movie,Manga,3.0,8.72,2025-07-18T00:00:00+00:00,
+55,55016,Idol,アイドル,Music,Original,1.0,8.72,2023-04-12T00:00:00+00:00,
+56,53223,Kingdom 5th Season,キングダム 第5シリーズ,TV,Manga,13.0,8.72,2024-01-14T00:00:00+00:00,2024-03-31T00:00:00+00:00
+57,39894,Hibike! Euphonium 3,響け！ユーフォニアム3,TV,Novel,13.0,8.72,2024-04-07T00:00:00+00:00,2024-06-30T00:00:00+00:00
+58,24701,Mushishi Zoku Shou 2nd Season,蟲師 続章,TV,Manga,10.0,8.72,2014-10-19T00:00:00+00:00,2014-12-21T00:00:00+00:00
+59,45649,The First Slam Dunk,THE FIRST SLAM DUNK,Movie,Manga,1.0,8.72,2022-12-03T00:00:00+00:00,
+60,44074,Shiguang Dailiren,時光代理人,ONA,Original,11.0,8.72,2021-04-30T00:00:00+00:00,2021-07-09T00:00:00+00:00
+61,48569,86 Part 2,86―エイティシックス―,TV,Light novel,12.0,8.72,2021-10-03T00:00:00+00:00,2022-03-19T00:00:00+00:00
+62,52215,Chi. Chikyuu no Undou ni Tsuite,チ。―地球の運動について―,TV,Manga,25.0,8.71,2024-10-05T00:00:00+00:00,2025-03-15T00:00:00+00:00
+63,50172,Mob Psycho 100 III,モブサイコ100 III,TV,Web manga,12.0,8.71,2022-10-06T00:00:00+00:00,2022-12-22T00:00:00+00:00
+64,47778,Kimetsu no Yaiba: Yuukaku-hen,鬼滅の刃 遊郭編,TV,Manga,11.0,8.71,2021-12-05T00:00:00+00:00,2022-02-13T00:00:00+00:00
+65,59986,Grand Blue Season 2,ぐらんぶる Season 2,TV,Manga,12.0,8.7,2025-07-08T00:00:00+00:00,
+66,53998,Bleach: Sennen Kessen-hen - Ketsubetsu-tan,BLEACH 千年血戦篇-訣別譚-,TV,Manga,13.0,8.7,2023-07-08T00:00:00+00:00,2023-09-30T00:00:00+00:00
+67,33095,Shouwa Genroku Rakugo Shinjuu: Sukeroku Futatabi-hen,昭和元禄落語心中～助六再び篇～,TV,Manga,12.0,8.7,2017-01-07T00:00:00+00:00,2017-03-25T00:00:00+00:00
+68,1575,Code Geass: Hangyaku no Lelouch,コードギアス 反逆のルルーシュ,TV,Original,25.0,8.7,2006-10-06T00:00:00+00:00,2007-07-29T00:00:00+00:00
+69,21939,Mushishi Zoku Shou,蟲師 続章,TV,Manga,10.0,8.69,2014-04-05T00:00:00+00:00,2014-06-21T00:00:00+00:00
+70,33352,Violet Evergarden,ヴァイオレット・エヴァーガーデン,TV,Light novel,13.0,8.69,2018-01-11T00:00:00+00:00,2018-04-05T00:00:00+00:00
+71,44,Rurouni Kenshin: Meiji Kenkaku Romantan - Tsuioku-hen,るろうに剣心―明治剣客浪漫譚―追憶編,OVA,Manga,4.0,8.69,1999-02-20T00:00:00+00:00,1999-09-22T00:00:00+00:00
+72,245,Great Teacher Onizuka,グレート・ティーチャー・オニヅカ,TV,Manga,43.0,8.68,1999-06-30T00:00:00+00:00,2000-09-17T00:00:00+00:00
+73,40434,Mo Dao Zu Shi: Wanjie Pian,魔道祖师 完结篇,ONA,Web novel,12.0,8.68,2021-08-07T00:00:00+00:00,2021-10-16T00:00:00+00:00
+74,58567,Ore dake Level Up na Ken Season 2: Arise from the Shadow,俺だけレベルアップな件 Season 2 -Arise from the Shadow-,TV,Web manga,13.0,8.67,2025-01-05T00:00:00+00:00,2025-03-30T00:00:00+00:00
+75,56784,Bleach: Sennen Kessen-hen - Soukoku-tan,BLEACH 千年血戦篇-相剋譚-,TV,Manga,14.0,8.67,2024-10-05T00:00:00+00:00,2024-12-28T00:00:00+00:00
+76,5258,Hajime no Ippo: New Challenger,はじめの一歩 新シリーズ,TV,Manga,26.0,8.67,2009-01-07T00:00:00+00:00,2009-07-01T00:00:00+00:00
+77,431,Howl no Ugoku Shiro,ハウルの動く城,Movie,Novel,1.0,8.67,2004-11-20T00:00:00+00:00,
+78,164,Mononoke Hime,もののけ姫,Movie,Original,1.0,8.67,1997-07-12T00:00:00+00:00,
+79,57864,Monogatari Series: Off & Monster Season,〈物語〉シリーズ オフ&モンスターシーズン,ONA,Light novel,14.0,8.66,2024-07-06T00:00:00+00:00,2024-10-19T00:00:00+00:00
+80,49413,Shiguang Dailiren II,时光代理人 第二季,ONA,Original,12.0,8.65,2023-07-14T00:00:00+00:00,2023-09-22T00:00:00+00:00
+81,457,Mushishi,蟲師,TV,Manga,26.0,8.65,2005-10-23T00:00:00+00:00,2006-06-19T00:00:00+00:00
+82,50399,Tian Guan Cifu Er,天官賜福 貳,ONA,Web novel,12.0,8.65,2023-10-18T00:00:00+00:00,2024-01-17T00:00:00+00:00
+83,58125,Look Back,ルックバック,Movie,Manga,1.0,8.64,2024-06-28T00:00:00+00:00,
+84,33050,Fate/stay night Movie: Heaven's Feel - III. Spring Song,劇場版「Fate/stay night [Heaven's Feel] III.spring song」,Movie,Visual novel,1.0,8.64,2020-08-15T00:00:00+00:00,
+85,2001,Tengen Toppa Gurren Lagann,天元突破グレンラガン,TV,Original,27.0,8.64,2007-04-01T00:00:00+00:00,2007-09-30T00:00:00+00:00
+86,46102,Odd Taxi,オッドタクシー,TV,Original,13.0,8.64,2021-04-06T00:00:00+00:00,2021-06-29T00:00:00+00:00
+87,23273,Shigatsu wa Kimi no Uso,四月は君の嘘,TV,Manga,22.0,8.64,2014-10-10T00:00:00+00:00,2015-03-20T00:00:00+00:00
+88,35760,Shingeki no Kyojin Season 3,進撃の巨人 Season3,TV,Manga,12.0,8.64,2018-07-23T00:00:00+00:00,2018-10-15T00:00:00+00:00
+89,34599,Made in Abyss,メイドインアビス,TV,Web manga,13.0,8.63,2017-07-07T00:00:00+00:00,2017-09-29T00:00:00+00:00
+90,11665,Natsume Yuujinchou Shi,夏目友人帳 肆,TV,Manga,13.0,8.63,2012-01-03T00:00:00+00:00,2012-03-27T00:00:00+00:00
+91,45576,Mushoku Tensei: Isekai Ittara Honki Dasu Part 2,無職転生 ～異世界行ったら本気だす～ 第2クール,TV,Light novel,12.0,8.63,2021-10-04T00:00:00+00:00,2021-12-20T00:00:00+00:00
+92,54898,Bungou Stray Dogs 5th Season,文豪ストレイドッグス,TV,Manga,11.0,8.62,2023-07-12T00:00:00+00:00,2023-09-20T00:00:00+00:00
+93,40591,Kaguya-sama wa Kokurasetai? Tensai-tachi no Renai Zunousen,かぐや様は告らせたい？～天才たちの恋愛頭脳戦～,TV,Manga,12.0,8.62,2020-04-11T00:00:00+00:00,2020-06-27T00:00:00+00:00
+94,22135,Ping Pong the Animation,ピンポン THE ANIMATION,TV,Manga,11.0,8.62,2014-04-11T00:00:00+00:00,2014-06-20T00:00:00+00:00
+95,1535,Death Note,デスノート,TV,Manga,37.0,8.62,2006-10-04T00:00:00+00:00,2007-06-27T00:00:00+00:00
+96,28891,Haikyuu!! Second Season,ハイキュー!! セカンドシーズン,TV,Manga,25.0,8.62,2015-10-04T00:00:00+00:00,2016-03-27T00:00:00+00:00
+97,57647,Uma Musume: Pretty Derby - Shin Jidai no Tobira,ウマ娘 プリティーダービー 新時代の扉,Movie,Game,1.0,8.61,2024-05-24T00:00:00+00:00,
+98,52742,Haikyuu!! Movie: Gomisuteba no Kessen,劇場版ハイキュー!! ゴミ捨て場の決戦,Movie,Manga,1.0,8.61,2024-02-16T00:00:00+00:00,
+99,34591,Natsume Yuujinchou Roku,夏目友人帳 陸,TV,Manga,11.0,8.61,2017-04-12T00:00:00+00:00,2017-06-21T00:00:00+00:00
+100,42310,Cyberpunk: Edgerunners,サイバーパンク エッジランナーズ,ONA,Game,10.0,8.61,2022-09-13T00:00:00+00:00,
+101,19647,Hajime no Ippo: Rising,はじめの一歩 Rising,TV,Manga,25.0,8.61,2013-10-06T00:00:00+00:00,2014-03-30T00:00:00+00:00
+102,36862,Made in Abyss Movie 3: Fukaki Tamashii no Reimei,劇場版メイドインアビス 深き魂の黎明,Movie,Web manga,1.0,8.61,2020-01-17T00:00:00+00:00,
+103,41084,Made in Abyss: Retsujitsu no Ougonkyou,メイドインアビス 烈日の黄金郷,TV,Web manga,12.0,8.61,2022-07-06T00:00:00+00:00,2022-09-28T00:00:00+00:00
+104,52701,Dungeon Meshi,ダンジョン飯,TV,Manga,24.0,8.6,2024-01-04T00:00:00+00:00,2024-06-13T00:00:00+00:00
+105,33,Kenpuu Denki Berserk,剣風伝奇ベルセルク,TV,Manga,25.0,8.6,1997-10-08T00:00:00+00:00,1998-04-01T00:00:00+00:00
+106,4565,Tengen Toppa Gurren Lagann Movie 2: Lagann-hen,劇場版 天元突破グレンラガン 螺巌篇,Movie,Original,1.0,8.59,2009-04-22T00:00:00+00:00,
+107,38329,Seishun Buta Yarou wa Yumemiru Shoujo no Yume wo Minai,青春ブタ野郎はゆめみる少女の夢を見ない,Movie,Light novel,1.0,8.59,2019-06-15T00:00:00+00:00,
+108,7311,Suzumiya Haruhi no Shoushitsu,涼宮ハルヒの消失,Movie,Light novel,1.0,8.59,2010-02-06T00:00:00+00:00,
+109,3786,Shin Evangelion Movie:||,シン・エヴァンゲリオン劇場版𝄇,Movie,Original,1.0,8.58,2021-03-08T00:00:00+00:00,
+110,37991,JoJo no Kimyou na Bouken Part 5: Ougon no Kaze,ジョジョの奇妙な冒険 黄金の風,TV,Manga,39.0,8.58,2018-10-06T00:00:00+00:00,2019-07-28T00:00:00+00:00
+111,28957,Mushishi Zoku Shou: Suzu no Shizuku,蟲師 続章: 鈴の雫,Movie,Manga,1.0,8.58,2015-05-16T00:00:00+00:00,
+112,55823,Natsume Yuujinchou Shichi,夏目友人帳 漆,TV,Manga,12.0,8.57,2024-10-08T00:00:00+00:00,2024-12-24T00:00:00+00:00
+113,49701,Doupo Cangqiong: San Nian Zhi Yue,斗破苍穹 三年之约,ONA,Novel,13.0,8.57,2021-10-31T00:00:00+00:00,2022-01-16T00:00:00+00:00
+114,877,Nana,NANA [ナナ],TV,Manga,47.0,8.57,2006-04-05T00:00:00+00:00,2007-03-28T00:00:00+00:00
+115,52034,[Oshi no Ko],【推しの子】,TV,Manga,11.0,8.56,2023-04-12T00:00:00+00:00,2023-06-28T00:00:00+00:00
+116,32983,Natsume Yuujinchou Go,夏目友人帳 伍,TV,Manga,11.0,8.56,2016-10-05T00:00:00+00:00,2016-12-21T00:00:00+00:00
+117,31757,Kizumonogatari II: Nekketsu-hen,傷物語〈Ⅱ熱血篇〉,Movie,Light novel,1.0,8.56,2016-08-19T00:00:00+00:00,
+118,12355,Ookami Kodomo no Ame to Yuki,おおかみこどもの雨と雪,Movie,Original,1.0,8.56,2012-07-21T00:00:00+00:00,
+119,10379,Natsume Yuujinchou San,夏目友人帳 参,TV,Manga,13.0,8.56,2011-07-05T00:00:00+00:00,2011-09-27T00:00:00+00:00
+120,16498,Shingeki no Kyojin,進撃の巨人,TV,Manga,25.0,8.56,2013-04-07T00:00:00+00:00,2013-09-29T00:00:00+00:00
+121,40776,Haikyuu!! To the Top Part 2,ハイキュー TO THE TOP 第2クール,TV,Manga,12.0,8.56,2020-10-03T00:00:00+00:00,2020-12-19T00:00:00+00:00
+122,32,"Shinseiki Evangelion Movie: Air/Magokoro wo, Kimi ni","新世紀エヴァンゲリオン劇場版 Air / まごころを, 君に",Movie,Original,1.0,8.56,1997-07-19T00:00:00+00:00,
+123,55791,[Oshi no Ko] 2nd Season,【推しの子】第2期,TV,Manga,13.0,8.55,2024-07-03T00:00:00+00:00,2024-10-06T00:00:00+00:00
+124,28735,Shouwa Genroku Rakugo Shinjuu,昭和元禄落語心中,TV,Manga,13.0,8.55,2016-01-09T00:00:00+00:00,2016-04-02T00:00:00+00:00
+125,36098,Kimi no Suizou wo Tabetai,君の膵臓をたべたい,Movie,Novel,1.0,8.55,2018-09-01T00:00:00+00:00,
+126,7785,Yojouhan Shinwa Taikei,四畳半神話大系,TV,Novel,11.0,8.55,2010-04-23T00:00:00+00:00,2010-07-02T00:00:00+00:00
+127,437,Perfect Blue,パーフェクトブルー,Movie,Novel,1.0,8.55,1998-02-28T00:00:00+00:00,
+128,170,Slam Dunk,スラムダンク,TV,Manga,101.0,8.55,1993-10-16T00:00:00+00:00,1996-03-23T00:00:00+00:00
+129,40456,Kimetsu no Yaiba Movie: Mugen Ressha-hen,劇場版 鬼滅の刃 無限列車編,Movie,Manga,1.0,8.55,2020-10-16T00:00:00+00:00,
+130,59636,Uma Musume: Cinderella Gray,ウマ娘 シンデレラグレイ,TV,Manga,13.0,8.54,2025-04-06T00:00:00+00:00,2025-06-29T00:00:00+00:00
+131,30484,Steins;Gate 0,シュタインズ・ゲート ゼロ,TV,Visual novel,23.0,8.54,2018-04-12T00:00:00+00:00,2018-09-27T00:00:00+00:00
+132,11741,Fate/Zero 2nd Season,フェイト/ゼロ 2ndシーズン,TV,Light novel,12.0,8.54,2012-04-08T00:00:00+00:00,2012-06-24T00:00:00+00:00
+133,40748,Jujutsu Kaisen,呪術廻戦,TV,Manga,24.0,8.54,2020-10-03T00:00:00+00:00,2021-03-27T00:00:00+00:00
+134,25777,Shingeki no Kyojin Season 2,進撃の巨人 Season2,TV,Manga,12.0,8.53,2017-04-01T00:00:00+00:00,2017-06-17T00:00:00+00:00
+135,5300,Zoku Natsume Yuujinchou,続 夏目友人帳,TV,Manga,13.0,8.53,2009-01-06T00:00:00+00:00,2009-03-31T00:00:00+00:00
+136,578,Hotaru no Haka,火垂るの墓,Movie,Novel,1.0,8.53,1988-04-16T00:00:00+00:00,
+137,40417,Fruits Basket 2nd Season,フルーツバスケット 2nd season,TV,Manga,25.0,8.53,2020-04-07T00:00:00+00:00,2020-09-22T00:00:00+00:00
+138,53273,JoJo no Kimyou na Bouken Part 6: Stone Ocean Part 3,ジョジョの奇妙な冒険 ストーンオーシャン,ONA,Manga,14.0,8.52,2022-12-01T00:00:00+00:00,
+139,21329,Mushishi: Hihamukage,蟲師 特別篇「日蝕む翳」,TV Special,Manga,1.0,8.52,2014-01-04T00:00:00+00:00,
+140,7472,Gintama Movie 1: Shinyaku Benizakura-hen,劇場版 銀魂 新訳紅桜篇,Movie,Manga,1.0,8.52,2010-04-24T00:00:00+00:00,
+141,12365,Bakuman. 3rd Season,バクマン。,TV,Manga,25.0,8.52,2012-10-06T00:00:00+00:00,2013-03-30T00:00:00+00:00
+142,205,Samurai Champloo,サムライチャンプルー,TV,Original,26.0,8.52,2004-05-20T00:00:00+00:00,2005-03-19T00:00:00+00:00
+143,60543,Dandadan 2nd Season,ダンダダン 第2期,TV,Manga,12.0,8.51,2025-07-04T00:00:00+00:00,2025-09-19T00:00:00+00:00
+144,4282,Kara no Kyoukai Movie 5: Mujun Rasen,劇場版 空の境界 the Garden of sinners 第五章『矛盾螺旋』,Movie,Light novel,1.0,8.51,2008-08-16T00:00:00+00:00,
+145,35843,Gintama. Porori-hen,銀魂。ポロリ編,TV,Manga,13.0,8.51,2017-10-02T00:00:00+00:00,2017-12-25T00:00:00+00:00
+146,801,Koukaku Kidoutai: Stand Alone Complex 2nd GIG,攻殻機動隊 S.A.C. 2nd GIG,TV,Manga,26.0,8.51,2004-01-01T00:00:00+00:00,2005-01-08T00:00:00+00:00
+147,40664,Shoujo☆Kageki Revue Starlight Movie,劇場版 少女☆歌劇 レヴュースタァライト,Movie,Original,1.0,8.51,2021-06-04T00:00:00+00:00,
+148,38474,Yuru Camp△ Season 2,ゆるキャン△ SEASON2,TV,Manga,13.0,8.5,2021-01-07T00:00:00+00:00,2021-04-01T00:00:00+00:00
+149,35839,Sora yori mo Tooi Basho,宇宙よりも遠い場所,TV,Original,13.0,8.5,2018-01-02T00:00:00+00:00,2018-03-27T00:00:00+00:00
+150,31933,JoJo no Kimyou na Bouken Part 4: Diamond wa Kudakenai,ジョジョの奇妙な冒険 ダイヤモンドは砕けない,TV,Manga,39.0,8.5,2016-04-02T00:00:00+00:00,2016-12-24T00:00:00+00:00
+151,44070,Tian Guan Cifu Special,天官赐福特别节目,ONA,Web novel,1.0,8.5,2021-02-16T00:00:00+00:00,
+152,11981,Mahou Shoujo Madoka★Magica Movie 3: Hangyaku no Monogatari,劇場版 魔法少女まどか☆マギカ 叛逆の物語,Movie,Original,1.0,8.49,2013-10-26T00:00:00+00:00,
+153,32182,Mob Psycho 100,モブサイコ100,TV,Web manga,12.0,8.49,2016-07-11T00:00:00+00:00,2016-09-27T00:00:00+00:00
+154,40834,Ousama Ranking,王様ランキング,TV,Web manga,23.0,8.49,2021-10-15T00:00:00+00:00,2022-03-25T00:00:00+00:00
+155,60544,Nezha Zhi Mo Tong Nao Hai,哪吒之魔童闹海,Movie,Original,1.0,8.48,2025-01-29T00:00:00+00:00,
+156,57334,Dandadan,ダンダダン,TV,Manga,12.0,8.48,2024-10-04T00:00:00+00:00,2024-12-20T00:00:00+00:00
+157,37779,Yakusoku no Neverland,約束のネバーランド,TV,Manga,12.0,8.48,2019-01-11T00:00:00+00:00,2019-03-29T00:00:00+00:00
+158,12431,Uchuu Kyoudai,宇宙兄弟,TV,Manga,99.0,8.48,2012-04-01T00:00:00+00:00,2014-03-22T00:00:00+00:00
+159,30276,One Punch Man,ワンパンマン,TV,Web manga,12.0,8.48,2015-10-05T00:00:00+00:00,2015-12-21T00:00:00+00:00
+160,33049,Fate/stay night Movie: Heaven's Feel - II. Lost Butterfly,劇場版「Fate/stay night [Heaven's Feel] II.lost butterfly」,Movie,Visual novel,1.0,8.47,2019-01-12T00:00:00+00:00,
+161,30654,Ansatsu Kyoushitsu 2nd Season,暗殺教室　第２期,TV,Manga,25.0,8.47,2016-01-08T00:00:00+00:00,2016-07-01T00:00:00+00:00
+162,3297,Aria the Origination,ARIA The ORIGINATION,TV,Manga,13.0,8.47,2008-01-08T00:00:00+00:00,2008-04-01T00:00:00+00:00
+163,47194,Summertime Render,サマータイムレンダ,TV,Manga,25.0,8.47,2022-04-15T00:00:00+00:00,2022-09-30T00:00:00+00:00
+164,10165,Nichijou,日常,TV,Manga,26.0,8.47,2011-04-03T00:00:00+00:00,2011-09-25T00:00:00+00:00
+165,60988,Tian Guan Cifu Short Film,天官賜福 短片,ONA,Web novel,,8.46,2025-02-12T00:00:00+00:00,
+166,56538,Kimi ni Todoke 3rd Season,君に届け3RD SEASON,ONA,Manga,5.0,8.46,2024-08-01T00:00:00+00:00,
+167,38450,Mo Dao Zu Shi: Xian Yun Pian,魔道祖师 羡云篇,ONA,Web novel,8.0,8.46,2019-08-03T00:00:00+00:00,2019-09-21T00:00:00+00:00
+168,37208,Mo Dao Zu Shi,魔道祖师,ONA,Web novel,15.0,8.46,2018-07-09T00:00:00+00:00,2018-10-06T00:00:00+00:00
+169,6114,Rainbow: Nisha Rokubou no Shichinin,RAINBOW 二舎六房の七人,TV,Manga,26.0,8.46,2010-04-07T00:00:00+00:00,2010-09-29T00:00:00+00:00
+170,44087,Gintama: The Semi-Final,銀魂 THE SEMI-FINAL,Special,Manga,2.0,8.46,2021-01-15T00:00:00+00:00,2021-01-20T00:00:00+00:00
+171,392,Yuu☆Yuu☆Hakusho,幽☆遊☆白書,TV,Manga,112.0,8.46,1992-10-10T00:00:00+00:00,1995-01-07T00:00:00+00:00
+172,58222,Given Movie 3: Umi e,映画 ギヴン 海へ,Movie,Manga,1.0,8.45,2024-09-20T00:00:00+00:00,
+173,54857,Re:Zero kara Hajimeru Isekai Seikatsu 3rd Season,Re:ゼロから始める異世界生活 3rd season,TV,Light novel,16.0,8.45,2024-10-02T00:00:00+00:00,2025-03-26T00:00:00+00:00
+174,35737,Pluto,プルートウ,ONA,Manga,8.0,8.45,2023-10-26T00:00:00+00:00,
+175,31181,Owarimonogatari,終物語,TV,Light novel,12.0,8.45,2015-10-04T00:00:00+00:00,2015-12-20T00:00:00+00:00
+176,11577,Steins;Gate Movie: Fuka Ryouiki no Déjà vu,劇場版 シュタインズゲート 負荷領域のデジャヴ,Movie,Visual novel,1.0,8.45,2013-04-20T00:00:00+00:00,
+177,36649,Banana Fish,BANANA FISH,TV,Manga,24.0,8.45,2018-07-06T00:00:00+00:00,2018-12-21T00:00:00+00:00
+178,50265,Spy x Family,SPY×FAMILY,TV,Manga,12.0,8.45,2022-04-09T00:00:00+00:00,2022-06-25T00:00:00+00:00
+179,37379,Chihayafuru 3,ちはやふる 3,TV,Manga,24.0,8.45,2019-10-23T00:00:00+00:00,2020-03-25T00:00:00+00:00
+180,49818,Guimi Zhi Zhu: Xiaochou Pian,诡秘之主 小丑篇,ONA,Web novel,13.0,8.44,2025-06-28T00:00:00+00:00,
+181,26055,JoJo no Kimyou na Bouken Part 3: Stardust Crusaders - Egypt-hen,ジョジョの奇妙な冒険 スターダストクルセイダース エジプト編,TV,Manga,24.0,8.44,2015-01-10T00:00:00+00:00,2015-06-20T00:00:00+00:00
+182,44511,Chainsaw Man,チェンソーマン,TV,Manga,12.0,8.44,2022-10-12T00:00:00+00:00,2022-12-28T00:00:00+00:00
+183,37105,Grand Blue,ぐらんぶる,TV,Manga,12.0,8.44,2018-07-14T00:00:00+00:00,2018-09-29T00:00:00+00:00
+184,51039,Doupo Cangqiong: Nian Fan,斗破苍穹年番,ONA,Novel,209.0,8.44,2022-07-31T00:00:00+00:00,
+185,53447,Tu Bian Yingxiong X,凸变英雄X,ONA,Original,24.0,8.43,2025-04-06T00:00:00+00:00,
+186,36999,Zoku Owarimonogatari,続・終物語,TV,Light novel,6.0,8.43,2019-05-19T00:00:00+00:00,2019-06-23T00:00:00+00:00
+187,50330,Bungou Stray Dogs 4th Season,文豪ストレイドッグス,TV,Manga,13.0,8.43,2023-01-04T00:00:00+00:00,2023-03-29T00:00:00+00:00
+188,136,Hunter x Hunter,HUNTER×HUNTER（ハンター×ハンター）,TV,Manga,62.0,8.43,1999-10-16T00:00:00+00:00,2001-03-31T00:00:00+00:00
+189,38000,Kimetsu no Yaiba,鬼滅の刃,TV,Manga,26.0,8.43,2019-04-06T00:00:00+00:00,2019-09-28T00:00:00+00:00
+190,20583,Haikyuu!!,ハイキュー!!,TV,Manga,25.0,8.43,2014-04-06T00:00:00+00:00,2014-09-21T00:00:00+00:00
+191,40059,Golden Kamuy 3rd Season,ゴールデンカムイ,TV,Manga,12.0,8.43,2020-10-05T00:00:00+00:00,2020-12-21T00:00:00+00:00
+192,24687,Mushishi Zoku Shou: Odoro no Michi,蟲師 続章,TV Special,Manga,1.0,8.42,2014-08-20T00:00:00+00:00,
+193,36538,Natsume Yuujinchou Movie: Utsusemi ni Musubu,劇場版 夏目友人帳 ～うつせみに結ぶ～,Movie,Manga,1.0,8.42,2018-09-29T00:00:00+00:00,
+194,42203,Re:Zero kara Hajimeru Isekai Seikatsu 2nd Season Part 2,Re：ゼロから始める異世界生活,TV,Light novel,12.0,8.42,2021-01-06T00:00:00+00:00,2021-03-24T00:00:00+00:00
+195,38889,Kono Oto Tomare! Part 2,この音とまれ！,TV,Manga,13.0,8.42,2019-10-06T00:00:00+00:00,2019-12-29T00:00:00+00:00
+196,21899,Gintama: Yorinuki Gintama-san on Theater 2D,銀魂 よりぬき銀魂さんオンシアター2D,Movie,Manga,2.0,8.42,2012-08-26T00:00:00+00:00,
+197,25781,Shingeki no Kyojin: Kuinaki Sentaku,進撃の巨人 悔いなき選択,OVA,Visual novel,2.0,8.42,2014-12-09T00:00:00+00:00,2015-04-09T00:00:00+00:00
+198,49722,Karakai Jouzu no Takagi-san Movie,からかい上手の高木さん,Movie,Manga,1.0,8.42,2022-06-10T00:00:00+00:00,
+199,467,Koukaku Kidoutai: Stand Alone Complex,攻殻機動隊 STAND ALONE COMPLEX,TV,Manga,26.0,8.42,2002-10-01T00:00:00+00:00,2003-10-01T00:00:00+00:00
+200,39741,Violet Evergarden Gaiden: Eien to Jidou Shuki Ningyou,ヴァイオレット・エヴァーガーデン 外伝 -永遠と自動手記人形-,Movie,Light novel,1.0,8.42,2019-09-06T00:00:00+00:00,
+201,45556,Wu Liuqi: Xuanwu Guo Pian,伍六七之玄武国篇,ONA,Original,10.0,8.42,2021-01-21T00:00:00+00:00,2021-05-05T00:00:00+00:00
+202,55888,Mushoku Tensei II: Isekai Ittara Honki Dasu Part 2,無職転生 II ～異世界行ったら本気だす～ (第2クール),TV,Light novel,12.0,8.41,2024-04-08T00:00:00+00:00,2024-07-01T00:00:00+00:00
+203,33255,Saiki Kusuo no Ψ-nan,斉木楠雄のΨ難,TV,Manga,120.0,8.41,2016-07-04T00:00:00+00:00,2016-12-26T00:00:00+00:00
+204,34612,Saiki Kusuo no Ψ-nan 2,斉木楠雄のΨ難 2,TV,Manga,24.0,8.41,2018-01-17T00:00:00+00:00,2018-06-27T00:00:00+00:00
+205,40730,Tian Guan Cifu,天官賜福,ONA,Web novel,11.0,8.41,2020-10-31T00:00:00+00:00,2021-01-02T00:00:00+00:00
+206,2246,Mononoke,モノノ怪,TV,Original,12.0,8.41,2007-07-13T00:00:00+00:00,2007-09-28T00:00:00+00:00
+207,36885,Saenai Heroine no Sodatekata Fine,冴えない彼女の育てかた Fine,Movie,Light novel,1.0,8.41,2019-10-26T00:00:00+00:00,
+208,38040,Kono Subarashii Sekai ni Shukufuku wo! Movie: Kurenai Densetsu,映画 この素晴らしい世界に祝福を！紅伝説,Movie,Light novel,1.0,8.41,2019-08-30T00:00:00+00:00,
+209,36275,Natsume Yuujinchou Roku Specials,夏目友人帳 陸 特別編,Special,Manga,2.0,8.4,2017-09-27T00:00:00+00:00,2017-10-25T00:00:00+00:00
+210,48561,Jujutsu Kaisen 0 Movie,劇場版 呪術廻戦 0,Movie,Manga,1.0,8.4,2021-12-24T00:00:00+00:00,
+211,30709,Kamisama Hajimemashita: Kako-hen,神様はじめました～過去編～,OVA,Manga,4.0,8.4,2015-08-20T00:00:00+00:00,2016-08-19T00:00:00+00:00
+212,37999,Kaguya-sama wa Kokurasetai: Tensai-tachi no Renai Zunousen,かぐや様は告らせたい～天才たちの恋愛頭脳戦～,TV,Manga,12.0,8.4,2019-01-12T00:00:00+00:00,2019-03-30T00:00:00+00:00
+213,53236,Road of Naruto,ROAD OF NARUTO,PV,Manga,1.0,8.39,2022-10-03T00:00:00+00:00,
+214,53065,Sono Bisque Doll wa Koi wo Suru Season 2,その着せ替え人形は恋をする Season 2,TV,Manga,12.0,8.39,2025-07-06T00:00:00+00:00,2025-09-21T00:00:00+00:00
+215,35851,Sayonara no Asa ni Yakusoku no Hana wo Kazarou,さよならの朝に約束の花をかざろう,Movie,Original,1.0,8.39,2018-02-24T00:00:00+00:00,
+216,4921,Ramayana: The Legend of Prince Rama,ラーマーヤナ ラーマ王子伝説,Movie,Other,1.0,8.39,1993-01-15T00:00:00+00:00,
+217,35557,Houseki no Kuni,宝石の国,TV,Manga,12.0,8.39,2017-10-07T00:00:00+00:00,2017-12-23T00:00:00+00:00
+218,5028,Major S5,メジャー,TV,Manga,25.0,8.39,2009-01-10T00:00:00+00:00,2009-06-27T00:00:00+00:00
+219,50183,Blue Giant,BLUE GIANT,Movie,Manga,1.0,8.39,2023-02-17T00:00:00+00:00,
+220,56523,Tunshi Xingkong 3rd Season,吞噬星空 第三季,ONA,Novel,33.0,8.38,2022-09-14T00:00:00+00:00,2023-04-26T00:00:00+00:00
+221,53672,Violet Evergarden: Recollections,ヴァイオレット・エヴァーガーデン特別総集版,Special,Light novel,1.0,8.38,2021-10-29T00:00:00+00:00,
+222,37515,Made in Abyss Movie 2: Hourou Suru Tasogare,劇場版総集編【後編】メイドインアビス 放浪する黄昏,Movie,Web manga,1.0,8.38,2019-01-18T00:00:00+00:00,
+223,37965,Kaze ga Tsuyoku Fuiteiru,風が強く吹いている,TV,Novel,23.0,8.38,2018-10-03T00:00:00+00:00,2019-03-27T00:00:00+00:00
+224,46095,Vivy: Fluorite Eye's Song,Vivy -Fluorite Eye's Song- (ヴィヴィ -フローライトアイズソング-),TV,Original,13.0,8.38,2021-04-03T00:00:00+00:00,2021-06-19T00:00:00+00:00
+225,40787,Josee to Tora to Sakana-tachi,ジョゼと虎と魚たち,Movie,Novel,1.0,8.38,2020-12-25T00:00:00+00:00,
+226,9756,Mahou Shoujo Madoka★Magica,魔法少女まどか★マギカ,TV,Original,12.0,8.38,2011-01-07T00:00:00+00:00,2011-04-22T00:00:00+00:00
+227,32366,Gintama°: Aizome Kaori-hen,銀魂　愛染香篇,OVA,Manga,2.0,8.38,2016-08-04T00:00:00+00:00,2016-11-04T00:00:00+00:00
+228,5,Cowboy Bebop: Tengoku no Tobira,カウボーイビバップ 天国の扉,Movie,Original,1.0,8.38,2001-09-01T00:00:00+00:00,
+229,38475,Yuru Camp△ Movie,映画 ゆるキャン△,Movie,Manga,1.0,8.38,2022-07-01T00:00:00+00:00,
+230,55318,Medalist,メダリスト,TV,Manga,13.0,8.37,2025-01-05T00:00:00+00:00,2025-03-30T00:00:00+00:00
+231,55102,Girls Band Cry,ガールズバンドクライ,TV,Original,13.0,8.37,2024-04-06T00:00:00+00:00,2024-06-29T00:00:00+00:00
+232,39167,Girls & Panzer: Saishuushou Part 4,『ガールズ＆パンツァー 最終章』第4話,Movie,Original,1.0,8.37,2023-10-06T00:00:00+00:00,
+233,5205,Kara no Kyoukai Movie 7: Satsujin Kousatsu (Go),劇場版 空の境界 the Garden of sinners 第七章『殺人考察（後）』,Movie,Light novel,1.0,8.37,2009-08-08T00:00:00+00:00,
+234,5941,Cross Game,クロスゲーム,TV,Manga,50.0,8.37,2009-04-05T00:00:00+00:00,2010-03-28T00:00:00+00:00
+235,31646,3-gatsu no Lion,3月のライオン,TV,Manga,22.0,8.37,2016-10-08T00:00:00+00:00,2017-03-18T00:00:00+00:00
+236,11979,Mahou Shoujo Madoka★Magica Movie 2: Eien no Monogatari,劇場版 魔法少女まどか☆マギカ 永遠の物語,Movie,Original,1.0,8.37,2012-10-13T00:00:00+00:00,
+237,49310,Fruits Basket: Prelude,フルーツバスケット -prelude-,Movie,Manga,1.0,8.37,2022-02-18T00:00:00+00:00,
+238,38883,Haikyuu!! To the Top,ハイキュー!! TO THE TOP,TV,Manga,13.0,8.37,2020-01-11T00:00:00+00:00,2020-04-04T00:00:00+00:00
+239,49721,Karakai Jouzu no Takagi-san 3,からかい上手の高木さん3,TV,Manga,12.0,8.37,2022-01-08T00:00:00+00:00,2022-03-26T00:00:00+00:00
+240,14397,Chihayafuru 2,ちはやふる 2,TV,Manga,25.0,8.37,2013-01-12T00:00:00+00:00,2013-06-29T00:00:00+00:00
+241,22789,Barakamon,ばらかもん,TV,Web manga,12.0,8.37,2014-07-06T00:00:00+00:00,2014-09-28T00:00:00+00:00
+242,56524,Tunshi Xingkong 4th Season,吞噬星空 第四季,ONA,Novel,123.0,8.36,2023-10-03T00:00:00+00:00,
+243,55809,Xian Ni,仙逆,ONA,Novel,128.0,8.36,2023-09-25T00:00:00+00:00,
+244,9617,K-On! Movie,映画 けいおん！,Movie,4-koma manga,1.0,8.36,2011-12-03T00:00:00+00:00,
+245,9260,Kizumonogatari I: Tekketsu-hen,傷物語〈Ⅰ鉄血篇〉,Movie,Light novel,1.0,8.36,2016-01-08T00:00:00+00:00,
+246,6945,Gintama: Shiroyasha Koutan,ジャンプアニメツアー 2008 白夜叉降誕,Special,Manga,1.0,8.36,2008-09-21T00:00:00+00:00,
+247,185,Initial D First Stage,頭文字〈イニシャル〉D,TV,Manga,26.0,8.36,1998-04-19T00:00:00+00:00,1998-12-06T00:00:00+00:00
+248,30,Shinseiki Evangelion,新世紀エヴァンゲリオン,TV,Original,26.0,8.36,1995-10-04T00:00:00+00:00,1996-03-27T00:00:00+00:00
+249,53540,Meitantei Conan Movie 26: Kurogane no Submarine,名探偵コナン 黒鉄の魚影 (サブマリン),Movie,Manga,1.0,8.35,2023-04-14T00:00:00+00:00,
+250,39547,Yahari Ore no Seishun Love Comedy wa Machigatteiru. Kan,やはり俺の青春ラブコメはまちがっている。完,TV,Light novel,12.0,8.35,2020-07-10T00:00:00+00:00,2020-09-25T00:00:00+00:00
+251,39808,Non Non Biyori Nonstop,のんのんびより のんすとっぷ,TV,Manga,12.0,8.35,2021-01-11T00:00:00+00:00,2021-03-29T00:00:00+00:00
+252,49458,Kono Subarashii Sekai ni Shukufuku wo! 3,この素晴らしい世界に祝福を！3,TV,Light novel,11.0,8.35,2024-04-10T00:00:00+00:00,2024-06-19T00:00:00+00:00
+253,572,Kaze no Tani no Nausicaä,風の谷のナウシカ,Movie,Manga,1.0,8.35,1984-03-11T00:00:00+00:00,
+254,2251,Baccano!,バッカーノ！,TV,Light novel,13.0,8.35,2007-07-27T00:00:00+00:00,2007-11-02T00:00:00+00:00
+255,338,Versailles no Bara,ベルサイユのばら,TV,Manga,40.0,8.35,1979-10-10T00:00:00+00:00,1980-09-03T00:00:00+00:00
+256,39535,Mushoku Tensei: Isekai Ittara Honki Dasu,無職転生 ～異世界行ったら本気だす～,TV,Light novel,11.0,8.35,2021-01-11T00:00:00+00:00,2021-03-22T00:00:00+00:00
+257,37095,"Violet Evergarden: Kitto ""Ai"" wo Shiru Hi ga Kuru no Darou","ヴァイオレット・エヴァーガーデンきっと""愛""を知る日が来るのだろう",Special,Light novel,1.0,8.35,2018-07-04T00:00:00+00:00,
+258,49926,Kimetsu no Yaiba: Mugen Ressha-hen,鬼滅の刃 無限列車編,TV,Manga,7.0,8.35,2021-10-10T00:00:00+00:00,2021-11-28T00:00:00+00:00
+259,39551,Tensei shitara Slime Datta Ken 2nd Season,転生したらスライムだった件,TV,Manga,12.0,8.35,2021-01-12T00:00:00+00:00,2021-03-30T00:00:00+00:00
+260,37822,Douluo Dalu 2nd Season,斗罗大陆,ONA,Novel,237.0,8.35,2018-12-01T00:00:00+00:00,2023-06-10T00:00:00+00:00
+261,2402,Ashita no Joe,あしたのジョー,TV,Manga,79.0,8.34,1970-04-01T00:00:00+00:00,1971-09-29T00:00:00+00:00
+262,31988,Hibike! Euphonium 2,響け！ユーフォニアム2,TV,Novel,13.0,8.34,2016-10-06T00:00:00+00:00,2016-12-29T00:00:00+00:00
+263,41025,Fumetsu no Anata e,不滅のあなたへ,TV,Manga,20.0,8.34,2021-04-12T00:00:00+00:00,2021-08-30T00:00:00+00:00
+264,46654,IDOLiSH7 Third Beat! Part 2,アイドリッシュセブン,TV,Game,17.0,8.34,2022-10-02T00:00:00+00:00,2023-02-26T00:00:00+00:00
+265,777,Hellsing Ultimate,HELLSING OVA,OVA,Manga,10.0,8.34,2006-02-10T00:00:00+00:00,2012-12-26T00:00:00+00:00
+266,55357,Bocchi the Rock! Movie,ぼっち・ざ・ろっく！劇場総集編,Movie,4-koma manga,2.0,8.33,2024-06-07T00:00:00+00:00,2024-08-09T00:00:00+00:00
+267,39587,Re:Zero kara Hajimeru Isekai Seikatsu 2nd Season,Re：ゼロから始める異世界生活,TV,Light novel,13.0,8.33,2020-07-08T00:00:00+00:00,2020-09-30T00:00:00+00:00
+268,41457,86,86―エイティシックス―,TV,Light novel,11.0,8.33,2021-04-11T00:00:00+00:00,2021-06-20T00:00:00+00:00
+269,13601,Psycho-Pass,サイコパス,TV,Original,22.0,8.33,2012-10-12T00:00:00+00:00,2013-03-22T00:00:00+00:00
+270,50407,Wu Shan Wu Xing: Xichuan Huan Zi Lin,雾山五行·犀川幻紫林,ONA,Original,4.0,8.33,2023-07-26T00:00:00+00:00,2023-08-16T00:00:00+00:00
+271,10030,Bakuman. 2nd Season,バクマン。2ndシーズン,TV,Manga,25.0,8.33,2011-10-01T00:00:00+00:00,2012-03-24T00:00:00+00:00
+272,20651,Natsume Yuujinchou: Itsuka Yuki no Hi ni,夏目友人帳 新作OVA いつかゆきのひに,OVA,Manga,1.0,8.33,2014-02-05T00:00:00+00:00,
+273,51805,Ginga Eiyuu Densetsu: Die Neue These - Sakubou,銀河英雄伝説 Die Neue These 策謀,Movie,Novel,12.0,8.32,2022-09-30T00:00:00+00:00,2022-11-25T00:00:00+00:00
+274,50250,Chiikawa,ちいかわ,TV,Web manga,,8.32,2022-04-04T00:00:00+00:00,
+275,10937,Kidou Senshi Gundam: The Origin,機動戦士ガンダムTHE ORIGIN,OVA,Manga,6.0,8.32,2015-02-28T00:00:00+00:00,2018-05-05T00:00:00+00:00
+276,28701,Fate/stay night: Unlimited Blade Works 2nd Season,Fate/stay night [Unlimited Blade Works] 2nd シーズン,TV,Visual novel,13.0,8.32,2015-04-05T00:00:00+00:00,2015-06-28T00:00:00+00:00
+277,5040,One Outs,ワンナウツ,TV,Manga,25.0,8.32,2008-10-08T00:00:00+00:00,2009-04-01T00:00:00+00:00
+278,5081,Bakemonogatari,化物語,TV,Light novel,15.0,8.32,2009-07-03T00:00:00+00:00,2010-06-25T00:00:00+00:00
+279,22535,Kiseijuu: Sei no Kakuritsu,寄生獣 セイの格率,TV,Manga,24.0,8.32,2014-10-09T00:00:00+00:00,2015-03-26T00:00:00+00:00
+280,10162,Usagi Drop,うさぎドロップ,TV,Manga,11.0,8.32,2011-07-08T00:00:00+00:00,2011-09-16T00:00:00+00:00
+281,48653,Yoru ni Kakeru,夜に駆ける,Music,Other,1.0,8.32,2019-11-16T00:00:00+00:00,
+282,42886,Ginga Eiyuu Densetsu: Die Neue These - Gekitotsu,銀河英雄伝説 Die Neue These 激突,Movie,Novel,12.0,8.32,2022-03-04T00:00:00+00:00,2022-05-13T00:00:00+00:00
+283,56752,Shiguang Dailiren: Yingdu Pian,時光代理人 英都篇,ONA,Original,6.0,8.31,2024-12-27T00:00:00+00:00,2025-01-31T00:00:00+00:00
+284,55644,Dr. Stone: New World Part 2,Dr.STONE NEW WORLD,TV,Manga,11.0,8.31,2023-10-12T00:00:00+00:00,2023-12-21T00:00:00+00:00
+285,54870,Seishun Buta Yarou wa Randoseru Girl no Yume wo Minai,青春ブタ野郎はランドセルガールの夢を見ない,Movie,Light novel,1.0,8.31,2023-12-01T00:00:00+00:00,
+286,51440,Sasaki to Miyano Movie: Sotsugyou-hen,映画 佐々木と宮野ー卒業編ー,Movie,Manga,1.0,8.31,2023-02-17T00:00:00+00:00,
+287,34534,Natsume Yuujinchou Go Specials,夏目友人帳 伍 特別編,Special,Manga,2.0,8.31,2017-03-30T00:00:00+00:00,2017-04-26T00:00:00+00:00
+288,12029,Uchuu Senkan Yamato 2199,宇宙戦艦ヤマト2199,OVA,Original,26.0,8.31,2012-05-25T00:00:00+00:00,2013-10-25T00:00:00+00:00
+289,39112,Kawaki wo Ameku,カワキヲアメク,Music,Original,1.0,8.31,2019-01-29T00:00:00+00:00,
+290,7655,Major S6,メジャー 第6シリーズ,TV,Manga,25.0,8.31,2010-04-03T00:00:00+00:00,2010-09-25T00:00:00+00:00
+291,2559,Romeo no Aoi Sora,ロミオの青い空,TV,Novel,33.0,8.31,1995-01-15T00:00:00+00:00,1995-12-17T00:00:00+00:00
+292,42984,Gotcha!,GOTCHA!,Music,Game,1.0,8.31,2020-09-29T00:00:00+00:00,
+293,34240,Shelter (Music),シェルター,Music,Original,1.0,8.31,2016-10-18T00:00:00+00:00,
+294,49571,Tunshi Xingkong 2nd Season,吞噬星空 第二季,ONA,Novel,26.0,8.31,2021-12-29T00:00:00+00:00,2022-09-07T00:00:00+00:00
+295,137,Hunter x Hunter: Original Video Animation,HUNTER×HUNTER Original Video Animation,OVA,Manga,8.0,8.31,2002-01-17T00:00:00+00:00,2002-04-17T00:00:00+00:00
+296,1210,NHK ni Youkoso!,N・H・Kにようこそ！,TV,Novel,24.0,8.31,2006-07-10T00:00:00+00:00,2006-12-18T00:00:00+00:00
+297,57433,Seishun Buta Yarou wa Santa Claus no Yume wo Minai,青春ブタ野郎はサンタクロースの夢を見ない,TV,Light novel,13.0,8.3,2025-07-05T00:00:00+00:00,2025-09-27T00:00:00+00:00
+298,17389,Kingdom 2nd Season,キングダム 第2シリーズ,TV,Manga,39.0,8.3,2013-06-08T00:00:00+00:00,2014-03-02T00:00:00+00:00
+299,5341,Ookami to Koushinryou II,狼と香辛料II,TV,Light novel,12.0,8.3,2009-07-09T00:00:00+00:00,2009-09-24T00:00:00+00:00
+300,40211,Luo Xiao Hei Zhan Ji (Movie),羅小黑戰記,Movie,Original,1.0,8.3,2019-09-07T00:00:00+00:00,
+301,4081,Natsume Yuujinchou,夏目友人帳,TV,Manga,13.0,8.3,2008-07-08T00:00:00+00:00,2008-09-30T00:00:00+00:00
+302,30230,Diamond no Ace: Second Season,ダイヤのA[エース]～Second Season～,TV,Manga,51.0,8.3,2015-04-06T00:00:00+00:00,2016-03-28T00:00:00+00:00
+303,3784,Evangelion Movie 2: Ha,ヱヴァンゲリヲン新劇場版:破,Movie,Original,1.0,8.3,2009-07-27T00:00:00+00:00,
+304,31043,Boku dake ga Inai Machi,僕だけがいない街,TV,Manga,12.0,8.3,2016-01-08T00:00:00+00:00,2016-03-25T00:00:00+00:00
+305,10534,Doraemon Movie 31: Shin Nobita to Tetsujin Heidan - Habatake Tenshi-tachi,映画 ドラえもん 新・のび太と鉄人兵団～はばたけ 天使たち～,Movie,Manga,1.0,8.3,2011-03-05T00:00:00+00:00,
+306,41487,Tensei shitara Slime Datta Ken 2nd Season Part 2,転生したらスライムだった件,TV,Manga,12.0,8.3,2021-07-06T00:00:00+00:00,2021-09-21T00:00:00+00:00
+307,10863,Steins;Gate: Oukoubakko no Poriomania,シュタインズ ゲート 横行跋扈のポリオマニア,Special,Visual novel,1.0,8.29,2012-02-22T00:00:00+00:00,
+308,6675,Redline,REDLINE,Movie,Original,1.0,8.29,2009-08-14T00:00:00+00:00,
+309,5420,Kemono no Souja Erin,獣の奏者エリン,TV,Novel,50.0,8.29,2009-01-10T00:00:00+00:00,2009-12-26T00:00:00+00:00
+310,24415,Kuroko no Basket 3rd Season,黒子のバスケ,TV,Manga,25.0,8.29,2015-01-11T00:00:00+00:00,2015-06-30T00:00:00+00:00
+311,6594,Katanagatari,刀語,TV,Light novel,12.0,8.29,2010-01-26T00:00:00+00:00,2010-12-11T00:00:00+00:00
+312,22507,Initial D Final Stage,頭文字 D Final Stage,TV,Manga,4.0,8.29,2014-05-16T00:00:00+00:00,2014-06-22T00:00:00+00:00
+313,12531,Sakamichi no Apollon,坂道のアポロン,TV,Manga,12.0,8.29,2012-04-13T00:00:00+00:00,2012-06-29T00:00:00+00:00
+314,39533,Given,ギヴン,TV,Manga,11.0,8.29,2019-07-12T00:00:00+00:00,2019-09-20T00:00:00+00:00
+315,1365,Meitantei Conan Movie 06: Baker Street no Bourei,名探偵コナン ベイカー街の亡霊,Movie,Manga,1.0,8.29,2002-04-20T00:00:00+00:00,
+316,57,Beck,ベック,TV,Manga,26.0,8.29,2004-10-07T00:00:00+00:00,2005-03-31T00:00:00+00:00
+317,9989,Ano Hi Mita Hana no Namae wo Bokutachi wa Mada Shiranai.,あの日見た花の名前を僕達はまだ知らない。,TV,Original,11.0,8.29,2011-04-15T00:00:00+00:00,2011-06-24T00:00:00+00:00
+318,43325,Yuukoku no Moriarty Part 2,憂国のモリアーティ,TV,Manga,13.0,8.29,2021-04-04T00:00:00+00:00,2021-06-27T00:00:00+00:00
+319,54595,Kage no Jitsuryokusha ni Naritakute! 2nd Season,陰の実力者になりたくて！ 2nd Season,TV,Light novel,12.0,8.28,2023-10-04T00:00:00+00:00,2023-12-20T00:00:00+00:00
+320,11917,Major: World Series,メジャー ワールドシリーズ編,OVA,Manga,2.0,8.28,2011-12-16T00:00:00+00:00,2012-01-18T00:00:00+00:00
+321,36371,Ginga Eiyuu Densetsu: Die Neue These - Seiran 3,銀河英雄伝説 Die Neue These 星乱 第3章,Movie,Novel,4.0,8.28,2019-11-29T00:00:00+00:00,
+322,759,Tokyo Godfathers,東京ゴッドファーザーズ,Movie,Original,1.0,8.28,2003-11-08T00:00:00+00:00,
+323,486,Kino no Tabi: The Beautiful World,キノの旅 -the Beautiful World-,TV,Light novel,13.0,8.28,2003-04-08T00:00:00+00:00,2003-07-08T00:00:00+00:00
+324,2150,Tanoshii Muumin Ikka,楽しいムーミン一家,TV,Book,78.0,8.28,1990-04-12T00:00:00+00:00,1991-10-03T00:00:00+00:00
+325,45,Rurouni Kenshin: Meiji Kenkaku Romantan,るろうに剣心 -明治剣客浪漫譚-,TV,Manga,94.0,8.28,1996-01-10T00:00:00+00:00,1998-09-08T00:00:00+00:00
+326,1735,Naruto: Shippuuden,-ナルト- 疾風伝,TV,Manga,500.0,8.28,2007-02-15T00:00:00+00:00,2017-03-23T00:00:00+00:00
+327,58572,"Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 2nd Season",シャングリラ・フロンティア～クソゲーハンター、神ゲーに挑まんとす～ 2nd season,TV,Manga,25.0,8.27,2024-10-13T00:00:00+00:00,2025-03-30T00:00:00+00:00
+328,52588,Kaijuu 8-gou,怪獣8号,TV,Manga,12.0,8.27,2024-04-13T00:00:00+00:00,2024-06-29T00:00:00+00:00
+329,38731,Diamond no Ace: Act II,ダイヤのA[エース] actII,TV,Manga,52.0,8.27,2019-04-02T00:00:00+00:00,2020-03-31T00:00:00+00:00
+330,19363,Gin no Saji 2nd Season,銀の匙,TV,Manga,11.0,8.27,2014-01-10T00:00:00+00:00,2014-03-28T00:00:00+00:00
+331,34798,Yuru Camp△,ゆるキャン△,TV,Manga,12.0,8.27,2018-01-04T00:00:00+00:00,2018-03-22T00:00:00+00:00
+332,30346,Doukyuusei,同級生,Movie,Manga,1.0,8.27,2016-02-20T00:00:00+00:00,
+333,25835,Shirobako,SHIROBAKO,TV,Original,24.0,8.27,2014-10-09T00:00:00+00:00,2015-03-26T00:00:00+00:00
+334,10087,Fate/Zero,フェイト/ゼロ,TV,Light novel,13.0,8.27,2011-10-02T00:00:00+00:00,2011-12-25T00:00:00+00:00
+335,9735,Gintama: Shinyaku Benizakura-hen,銀魂 新訳紅桜篇,Special,Manga,1.0,8.27,2010-12-15T00:00:00+00:00,
+336,43,Koukaku Kidoutai,GHOST IN THE SHELL（攻殻機動隊）,Movie,Manga,1.0,8.27,1995-11-18T00:00:00+00:00,
+337,10408,Hotarubi no Mori e,蛍火の杜へ,Movie,Manga,1.0,8.27,2011-09-17T00:00:00+00:00,
+338,38826,Tenki no Ko,天気の子,Movie,Original,1.0,8.27,2019-07-19T00:00:00+00:00,
+339,58390,Yofukashi no Uta Season 2,よふかしのうた Season2,TV,Manga,12.0,8.26,2025-07-04T00:00:00+00:00,2025-09-19T00:00:00+00:00
+340,32188,Steins;Gate: Kyoukaimenjou no Missing Link - Divide By Zero,シュタインズ・ゲート境界面上のミッシングリンク-Divide By Zero-,TV Special,Visual novel,1.0,8.26,2015-12-03T00:00:00+00:00,
+341,23327,Space☆Dandy 2nd Season,スペース☆ダンディ 第2シリーズ,TV,Original,13.0,8.26,2014-07-06T00:00:00+00:00,2014-09-25T00:00:00+00:00
+342,37520,Dororo,どろろ,TV,Manga,24.0,8.26,2019-01-07T00:00:00+00:00,2019-06-24T00:00:00+00:00
+343,44412,Doupo Cangqiong 4th Season,斗破苍穹 第四季,ONA,Novel,24.0,8.26,2021-03-28T00:00:00+00:00,2021-08-29T00:00:00+00:00
+344,3002,Gyakkyou Burai Kaiji: Ultimate Survivor,逆境無頼カイジ Ultimate Survivor,TV,Manga,26.0,8.26,2007-10-03T00:00:00+00:00,2008-04-02T00:00:00+00:00
+345,2685,Tsubasa: Tokyo Revelations,ツバサ TOKYO REVELATIONS,OVA,Manga,3.0,8.26,2007-11-16T00:00:00+00:00,2008-03-17T00:00:00+00:00
+346,513,Tenkuu no Shiro Laputa,天空の城ラピュタ,Movie,Original,1.0,8.26,1986-08-02T00:00:00+00:00,
+347,38691,Dr. Stone,ドクターストーン,TV,Manga,24.0,8.26,2019-07-05T00:00:00+00:00,2019-12-13T00:00:00+00:00
+348,50594,Suzume no Tojimari,すずめの戸締まり,Movie,Original,1.0,8.26,2022-11-11T00:00:00+00:00,
+349,53111,Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka IV: Shin Shou - Yakusai-hen,ダンジョンに出会いを求めるのは間違っているだろうかⅣ深章 厄災篇,TV,Light novel,11.0,8.25,2023-01-07T00:00:00+00:00,2023-03-18T00:00:00+00:00
+350,35111,Haikyuu!! Movie 4: Concept no Tatakai,ハイキュー!! コンセプトの戦い,Movie,Manga,1.0,8.25,2017-09-29T00:00:00+00:00,
+351,13125,Shinsekai yori,新世界より,TV,Novel,25.0,8.25,2012-09-29T00:00:00+00:00,2013-03-23T00:00:00+00:00
+352,2418,Stranger: Mukou Hadan,ストレンヂア -無皇刃譚-,Movie,Original,1.0,8.25,2007-09-29T00:00:00+00:00,
+353,1698,Nodame Cantabile,のだめカンタービレ,TV,Manga,23.0,8.25,2007-01-12T00:00:00+00:00,2007-06-15T00:00:00+00:00
+354,523,Tonari no Totoro,となりのトトロ,Movie,Original,1.0,8.25,1988-04-16T00:00:00+00:00,
+355,264,Hajime no Ippo: Champion Road,はじめの一歩 -Champion Road-,TV Special,Manga,1.0,8.25,2003-04-18T00:00:00+00:00,
+356,139,Hunter x Hunter: Greed Island Final,HUNTER×HUNTER G・I Final,OVA,Manga,14.0,8.25,2004-03-03T00:00:00+00:00,2004-08-18T00:00:00+00:00
+357,57592,Dr. Stone: Science Future,Dr.STONE SCIENCE FUTURE,TV,Manga,12.0,8.24,2025-01-09T00:00:00+00:00,2025-03-27T00:00:00+00:00
+358,57067,Fanren Xiu Xian Chuan: Xinghai Feichi,凡人修仙传 星海飞驰,ONA,Web novel,48.0,8.24,2023-11-25T00:00:00+00:00,2024-10-19T00:00:00+00:00
+359,52299,Ore dake Level Up na Ken,俺だけレベルアップな件,TV,Web manga,12.0,8.24,2024-01-07T00:00:00+00:00,2024-03-31T00:00:00+00:00
+360,37989,Golden Kamuy 2nd Season,ゴールデンカムイ,TV,Manga,12.0,8.24,2018-10-08T00:00:00+00:00,2018-12-24T00:00:00+00:00
+361,10271,Gyakkyou Burai Kaiji: Hakairoku-hen,逆境無頼カイジ 破戒録篇,TV,Manga,26.0,8.24,2011-04-06T00:00:00+00:00,2011-09-28T00:00:00+00:00
+362,36990,Non Non Biyori Movie: Vacation,劇場版 のんのんびより ばけーしょん,Movie,Manga,1.0,8.24,2018-08-25T00:00:00+00:00,
+363,44940,World Trigger 3rd Season,ワールドトリガー,TV,Manga,14.0,8.24,2021-10-10T00:00:00+00:00,2022-01-23T00:00:00+00:00
+364,32937,Kono Subarashii Sekai ni Shukufuku wo! 2,この素晴らしい世界に祝福を！ 2,TV,Light novel,10.0,8.24,2017-01-12T00:00:00+00:00,2017-03-16T00:00:00+00:00
+365,48316,Kage no Jitsuryokusha ni Naritakute!,陰の実力者になりたくて！,TV,Light novel,20.0,8.24,2022-10-05T00:00:00+00:00,2023-02-15T00:00:00+00:00
+366,1033,Sennen Joyuu,千年女優,Movie,Original,1.0,8.24,2002-09-14T00:00:00+00:00,
+367,31812,Kuroshitsuji Movie: Book of the Atlantic,劇場版 黒執事 Book of the Atlantic,Movie,Manga,1.0,8.24,2017-01-21T00:00:00+00:00,
+368,329,Planetes,プラネテス,TV,Manga,26.0,8.24,2003-10-04T00:00:00+00:00,2004-04-17T00:00:00+00:00
+369,265,Hajime no Ippo: Mashiba vs. Kimura,はじめの一歩 間柴vs木村 死刑執行,OVA,Manga,1.0,8.24,2003-09-05T00:00:00+00:00,
+370,34036,Meitantei Conan: Episode One - Chiisaku Natta Meitantei,名探偵コナン エピソードONE 小さくなった名探偵,TV Special,Manga,1.0,8.24,2016-12-09T00:00:00+00:00,
+371,31240,Re:Zero kara Hajimeru Isekai Seikatsu,Re:ゼロから始める異世界生活,TV,Light novel,25.0,8.24,2016-04-04T00:00:00+00:00,2016-09-19T00:00:00+00:00
+372,54959,BanG Dream! It's MyGO!!!!!,バンドリ！It's MyGO!!!!!,TV,Mixed media,13.0,8.23,2023-06-29T00:00:00+00:00,2023-09-14T00:00:00+00:00
+373,54029,Wu Liuqi: Anying Suming,伍六七之暗影宿命,ONA,Original,10.0,8.23,2023-01-18T00:00:00+00:00,2023-03-15T00:00:00+00:00
+374,37055,Youjo Senki Movie,劇場版 幼女戦記,Movie,Light novel,1.0,8.23,2019-02-08T00:00:00+00:00,
+375,25681,Kamisama Hajimemashita◎,神様はじめました◎,TV,Manga,12.0,8.23,2015-01-06T00:00:00+00:00,2015-03-31T00:00:00+00:00
+376,28805,Bakemono no Ko,バケモノの子,Movie,Original,1.0,8.23,2015-07-11T00:00:00+00:00,
+377,33051,Kidou Senshi Gundam: Tekketsu no Orphans 2nd Season,機動戦士ガンダム 鉄血のオルフェンズ 第2期,TV,Original,25.0,8.23,2016-10-02T00:00:00+00:00,2017-04-02T00:00:00+00:00
+378,11843,Danshi Koukousei no Nichijou,男子高校生の日常,TV,Web manga,12.0,8.23,2012-01-10T00:00:00+00:00,2012-03-27T00:00:00+00:00
+379,37450,Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai,青春ブタ野郎はバニーガール先輩の夢を見ない,TV,Light novel,13.0,8.23,2018-10-04T00:00:00+00:00,2018-12-27T00:00:00+00:00
+380,512,Majo no Takkyuubin,魔女の宅急便,Movie,Novel,1.0,8.23,1989-07-29T00:00:00+00:00,
+381,45577,IDOLiSH7 Third Beat!,アイドリッシュセブン Third BEAT!,TV,Game,13.0,8.23,2021-07-04T00:00:00+00:00,2021-09-26T00:00:00+00:00
+382,35838,Shoujo Shuumatsu Ryokou,少女終末旅行,TV,Web manga,12.0,8.23,2017-10-06T00:00:00+00:00,2017-12-22T00:00:00+00:00
+383,61322,Dr. Stone: Science Future Part 2,Dr.STONE SCIENCE FUTURE 第2クール,TV,Manga,12.0,8.22,2025-07-10T00:00:00+00:00,2025-09-25T00:00:00+00:00
+384,52684,Shen Yin Wangzuo 2nd Season,神印王座 第二季,ONA,Web novel,182.0,8.22,2022-11-10T00:00:00+00:00,
+385,52578,Boku no Kokoro no Yabai Yatsu,僕の心のヤバイやつ,TV,Manga,12.0,8.22,2023-04-02T00:00:00+00:00,2023-06-18T00:00:00+00:00
+386,51179,Mushoku Tensei II: Isekai Ittara Honki Dasu,無職転生 II ～異世界行ったら本気だす～,TV,Light novel,12.0,8.22,2023-07-10T00:00:00+00:00,2023-09-25T00:00:00+00:00
+387,35677,Liz to Aoi Tori,リズと青い鳥,Movie,Novel,1.0,8.22,2018-04-21T00:00:00+00:00,
+388,15227,Kono Sekai no Katasumi ni,この世界の片隅に,Movie,Manga,1.0,8.22,2016-11-12T00:00:00+00:00,
+389,5690,Nodame Cantabile Finale,のだめカンタービレ フィナーレ,TV,Manga,11.0,8.22,2010-01-15T00:00:00+00:00,2010-03-26T00:00:00+00:00
+390,47794,MILGЯAM,ミルグラム,Music,Other,,8.22,2020-05-01T00:00:00+00:00,
+391,40784,Wu Liuqi: Zui Qiang Fa Xing Shi,伍六七之最强发型师,ONA,Original,10.0,8.22,2019-10-23T00:00:00+00:00,2020-01-01T00:00:00+00:00
+392,11977,Mahou Shoujo Madoka★Magica Movie 1: Hajimari no Monogatari,劇場版 魔法少女まどか☆マギカ 始まりの物語,Movie,Original,1.0,8.22,2012-10-06T00:00:00+00:00,
+393,585,Mimi wo Sumaseba,耳をすませば,Movie,Manga,1.0,8.22,1995-07-15T00:00:00+00:00,
+394,49918,Boku no Hero Academia 6th Season,僕のヒーローアカデミア,TV,Manga,25.0,8.22,2022-10-01T00:00:00+00:00,2023-03-25T00:00:00+00:00
+395,440,Shoujo Kakumei Utena,少女革命ウテナ,TV,Original,39.0,8.22,1997-04-02T00:00:00+00:00,1997-12-24T00:00:00+00:00
+396,39247,Kobayashi-san Chi no Maid Dragon S,小林さんちのメイドラゴンS,TV,Manga,12.0,8.22,2021-07-08T00:00:00+00:00,2021-09-23T00:00:00+00:00
+397,6,Trigun,トライガン,TV,Manga,26.0,8.22,1998-04-01T00:00:00+00:00,1998-09-30T00:00:00+00:00
+398,53393,Tengoku Daimakyou,天国大魔境,TV,Manga,13.0,8.21,2023-04-01T00:00:00+00:00,2023-06-24T00:00:00+00:00
+399,12115,Berserk: Ougon Jidai-hen III - Kourin,ベルセルク 黄金時代篇Ⅲ 降臨,Movie,Manga,1.0,8.21,2013-02-01T00:00:00+00:00,
+400,38249,Saiki Kusuo no Ψ-nan: Kanketsu-hen,斉木楠雄のΨ難 完結編,TV Special,Manga,1.0,8.21,2018-12-28T00:00:00+00:00,
+401,2966,Ookami to Koushinryou,狼と香辛料,TV,Light novel,13.0,8.21,2008-01-09T00:00:00+00:00,2008-03-26T00:00:00+00:00
+402,35466,ReLIFE: Kanketsu-hen,ReLIFE 完結編,Special,Web manga,4.0,8.21,2018-03-21T00:00:00+00:00,
+403,38680,Fruits Basket 1st Season,フルーツバスケット,TV,Manga,25.0,8.21,2019-04-06T00:00:00+00:00,2019-09-21T00:00:00+00:00
+404,1842,Major S3,メジャー (第3シリーズ),TV,Manga,26.0,8.21,2007-01-06T00:00:00+00:00,2007-06-30T00:00:00+00:00
+405,50602,Spy x Family Part 2,SPY×FAMILY,TV,Manga,13.0,8.21,2022-10-01T00:00:00+00:00,2022-12-24T00:00:00+00:00
+406,16664,Kaguya-hime no Monogatari,かぐや姫の物語,Movie,Other,1.0,8.21,2013-11-23T00:00:00+00:00,
+407,372,Cardcaptor Sakura Movie 2: Fuuin Sareta Card,劇場版 カードキャプターさくら 封印されたカード,Movie,Manga,1.0,8.21,2000-07-15T00:00:00+00:00,
+408,59150,Wu Liuqi: Jiyi Suipian,伍六七之记忆碎片,ONA,Original,10.0,8.2,2024-10-02T00:00:00+00:00,2024-11-20T00:00:00+00:00
+409,57181,Ao no Hako,アオのハコ,TV,Manga,25.0,8.2,2024-10-03T00:00:00+00:00,2025-03-27T00:00:00+00:00
+410,55866,Yubisaki to Renren,ゆびさきと恋々,TV,Manga,12.0,8.2,2024-01-06T00:00:00+00:00,2024-03-23T00:00:00+00:00
+411,35110,Haikyuu!! Movie 3: Sainou to Sense,ハイキュー!! 才能とセンス,Movie,Manga,1.0,8.2,2017-09-15T00:00:00+00:00,
+412,37078,Quanzhi Gaoshou Specials,全职高手特别篇,ONA,Web novel,3.0,8.2,2018-04-27T00:00:00+00:00,2018-05-11T00:00:00+00:00
+413,38003,Bungou Stray Dogs 3rd Season,文豪ストレイドッグス 第3期,TV,Manga,12.0,8.2,2019-04-12T00:00:00+00:00,2019-06-28T00:00:00+00:00
+414,5460,Meitantei Conan Movie 13: Shikkoku no Chaser,名探偵コナン漆黒の追跡者(チェイサー),Movie,Manga,1.0,8.2,2009-04-18T00:00:00+00:00,
+415,42941,Uma Musume: Pretty Derby Season 2,ウマ娘 プリティーダービー Season 2,TV,Game,13.0,8.2,2021-01-05T00:00:00+00:00,2021-03-30T00:00:00+00:00
+416,23847,Yahari Ore no Seishun Love Comedy wa Machigatteiru. Zoku,やはり俺の青春ラブコメはまちがっている。続,TV,Light novel,13.0,8.2,2015-04-03T00:00:00+00:00,2015-06-26T00:00:00+00:00
+417,6811,InuYasha: Kanketsu-hen,犬夜叉 完結編,TV,Manga,26.0,8.2,2009-10-04T00:00:00+00:00,2010-03-30T00:00:00+00:00
+418,16894,Kuroko no Basket 2nd Season,黒子のバスケ,TV,Manga,25.0,8.2,2013-10-06T00:00:00+00:00,2014-03-30T00:00:00+00:00
+419,3091,xxxHOLiC◆Kei,×××HOLiC◆継,TV,Manga,13.0,8.2,2008-04-04T00:00:00+00:00,2008-06-27T00:00:00+00:00
+420,627,Major S1,メジャー （第1シリーズ）,TV,Manga,26.0,8.2,2004-11-13T00:00:00+00:00,2005-05-21T00:00:00+00:00
+421,40052,Great Pretender,GREAT PRETENDER,TV,Original,23.0,8.2,2020-07-09T00:00:00+00:00,2020-12-17T00:00:00+00:00
+422,813,Dragon Ball Z,ドラゴンボールZ,TV,Manga,291.0,8.2,1989-04-26T00:00:00+00:00,1996-01-31T00:00:00+00:00
+423,9863,SKET Dance,スケットダンス,TV,Manga,77.0,8.2,2011-04-07T00:00:00+00:00,2012-09-27T00:00:00+00:00
+424,18115,Magi: The Kingdom of Magic,マギ The kingdom of magic,TV,Manga,25.0,8.2,2013-10-06T00:00:00+00:00,2014-03-30T00:00:00+00:00
+425,36946,Dragon Ball Super: Broly,ドラゴンボール超（スーパー） ブロリー,Movie,Manga,1.0,8.2,2018-12-14T00:00:00+00:00,
+426,18617,Girls & Panzer Movie,ガールズ&パンツァー 劇場版,Movie,Original,1.0,8.19,2015-11-21T00:00:00+00:00,
+427,37171,Asobi Asobase,あそびあそばせ,TV,Manga,12.0,8.19,2018-07-08T00:00:00+00:00,2018-09-23T00:00:00+00:00
+428,40435,Mo Dao Zu Shi Q,魔道祖師Q,ONA,Web novel,30.0,8.19,2020-07-31T00:00:00+00:00,2021-01-29T00:00:00+00:00
+429,40853,Stand By Me Doraemon 2,STAND BY ME ドラえもん ２,Movie,Manga,1.0,8.19,2020-11-20T00:00:00+00:00,
+430,1453,Maison Ikkoku,めぞん一刻,TV,Manga,96.0,8.19,1986-03-26T00:00:00+00:00,1988-03-02T00:00:00+00:00
+431,32843,Senki Zesshou Symphogear XV,戦姫絶唱シンフォギアXV,TV,Original,13.0,8.19,2019-07-07T00:00:00+00:00,2019-09-29T00:00:00+00:00
+432,186,Initial D Second Stage,頭文字〈イニシャル〉D SECOND STAGE,TV,Manga,13.0,8.19,1999-10-15T00:00:00+00:00,2000-01-21T00:00:00+00:00
+433,42897,Horimiya,ホリミヤ,TV,Manga,13.0,8.19,2021-01-10T00:00:00+00:00,2021-04-04T00:00:00+00:00
+434,49114,Vanitas no Karte Part 2,ヴァニタスの手記,TV,Manga,12.0,8.19,2022-01-15T00:00:00+00:00,2022-04-02T00:00:00+00:00
+435,44055,Sasaki to Miyano,佐々木と宮野,TV,Web manga,12.0,8.19,2022-01-10T00:00:00+00:00,2022-03-28T00:00:00+00:00
+436,59228,Kuroshitsuji: Midori no Majo-hen,黒執事 -緑の魔女編-,TV,Manga,13.0,8.18,2025-04-05T00:00:00+00:00,2025-06-28T00:00:00+00:00
+437,53127,Fate/strange Fake: Whispers of Dawn,Fate/strange Fake -Whispers of Dawn-,TV Special,Light novel,1.0,8.18,2023-07-02T00:00:00+00:00,
+438,36370,Ginga Eiyuu Densetsu: Die Neue These - Seiran 2,銀河英雄伝説 Die Neue These 星乱 第2章,Movie,Novel,4.0,8.18,2019-10-25T00:00:00+00:00,
+439,10800,Chihayafuru,ちはやふる,TV,Manga,25.0,8.18,2011-10-05T00:00:00+00:00,2012-03-28T00:00:00+00:00
+440,7791,K-On!!,けいおん!!,TV,4-koma manga,26.0,8.18,2010-04-07T00:00:00+00:00,2010-09-29T00:00:00+00:00
+441,22297,Fate/stay night: Unlimited Blade Works,Fate/stay night [Unlimited Blade Works],TV,Visual novel,12.0,8.18,2014-10-12T00:00:00+00:00,2014-12-28T00:00:00+00:00
+442,37514,Made in Abyss Movie 1: Tabidachi no Yoake,劇場版総集編【前編】メイドインアビス 旅立ちの夜明け,Movie,Web manga,1.0,8.18,2019-01-04T00:00:00+00:00,
+443,32005,Meitantei Conan Movie 20: Junkoku no Nightmare,劇場版　名探偵コナン　純黒の悪夢（ナイトメア）,Movie,Manga,1.0,8.18,2016-04-16T00:00:00+00:00,
+444,40729,Nomad: Megalo Box 2,NOMAD メガロボクス2,TV,Original,13.0,8.18,2021-04-04T00:00:00+00:00,2021-06-27T00:00:00+00:00
+445,3226,Major S4,メジャー　（第4シリーズ),TV,Manga,26.0,8.18,2008-01-05T00:00:00+00:00,2008-06-28T00:00:00+00:00
+446,6864,xxxHOLiC Rou,xxxHOLiC 籠,OVA,Manga,2.0,8.18,2010-04-23T00:00:00+00:00,2011-03-09T00:00:00+00:00
+447,19123,One Piece: Episode of Merry - Mou Hitori no Nakama no Monogatari,ワンピース エピソード・オブ・メリー ～もうひとりの仲間の物語～,TV Special,Manga,1.0,8.18,2013-08-24T00:00:00+00:00,
+448,1142,Hachimitsu to Clover II,ハチミツとクローバー II,TV,Manga,12.0,8.18,2006-06-30T00:00:00+00:00,2006-09-15T00:00:00+00:00
+449,49574,Yi Nian Yong Heng: Chuan Cheng Pian,一念永恒 传承篇,ONA,Novel,54.0,8.18,2022-07-20T00:00:00+00:00,2023-07-12T00:00:00+00:00
+450,49590,Yojouhan Time Machine Blues,四畳半タイムマシンブルース,ONA,Novel,6.0,8.18,2022-09-14T00:00:00+00:00,2022-10-12T00:00:00+00:00
+451,138,Hunter x Hunter: Greed Island,HUNTER×HUNTER Greed Island,OVA,Manga,8.0,8.18,2003-02-05T00:00:00+00:00,2003-04-16T00:00:00+00:00
+452,23623,Non Non Biyori Repeat,のんのんびより りぴーと,TV,Manga,12.0,8.18,2015-07-07T00:00:00+00:00,2015-09-22T00:00:00+00:00
+453,38234,One Piece Movie 14: Stampede,劇場版『ONE PIECE STAMPEDE』（スタンピード）,Movie,Manga,1.0,8.18,2019-08-09T00:00:00+00:00,
+454,51019,Kimetsu no Yaiba: Katanakaji no Sato-hen,鬼滅の刃 刀鍛冶の里編,TV,Manga,11.0,8.18,2023-04-09T00:00:00+00:00,2023-06-18T00:00:00+00:00
+455,235,Meitantei Conan,名探偵コナン,TV,Manga,,8.18,1996-01-08T00:00:00+00:00,
+456,34636,Ballroom e Youkoso,ボールルームへようこそ,TV,Manga,24.0,8.18,2017-07-09T00:00:00+00:00,2017-12-17T00:00:00+00:00
+457,232,Cardcaptor Sakura,カードキャプターさくら,TV,Manga,70.0,8.18,1998-04-07T00:00:00+00:00,2000-03-21T00:00:00+00:00
+458,59833,Kono Subarashii Sekai ni Shukufuku wo! 3: Bonus Stage,この素晴らしい世界に祝福を！３ーBONUS STAGEー,OVA,Light novel,2.0,8.17,2025-04-25T00:00:00+00:00,
+459,55655,Cang Yuan Tu,沧元图,ONA,Web novel,26.0,8.17,2023-06-22T00:00:00+00:00,2023-12-07T00:00:00+00:00
+460,34537,Yoru wa Mijikashi Arukeyo Otome,夜は短し歩けよ乙女,Movie,Novel,1.0,8.17,2017-04-07T00:00:00+00:00,
+461,32867,Bungou Stray Dogs 2nd Season,文豪ストレイドッグス,TV,Manga,12.0,8.17,2016-10-06T00:00:00+00:00,2016-12-16T00:00:00+00:00
+462,33674,No Game No Life: Zero,ノーゲーム・ノーライフ ゼロ,Movie,Light novel,1.0,8.17,2017-07-15T00:00:00+00:00,
+463,39166,Girls & Panzer: Saishuushou Part 3,『ガールズ＆パンツァー 最終章』第3話,Movie,Original,1.0,8.17,2021-03-26T00:00:00+00:00,
+464,33323,"Kamisama Hajimemashita: Kamisama, Shiawase ni Naru",神様はじめました「神様、幸せになる」,OVA,Manga,1.0,8.17,2016-12-20T00:00:00+00:00,
+465,4107,Tengen Toppa Gurren Lagann Movie 1: Gurren-hen,劇場版 天元突破グレンラガン 紅蓮篇,Movie,Original,1.0,8.17,2008-09-06T00:00:00+00:00,
+466,18195,Little Busters! Refrain,リトルバスターズ！～Refrain～,TV,Visual novel,13.0,8.17,2013-10-05T00:00:00+00:00,2013-12-28T00:00:00+00:00
+467,7674,Bakuman.,バクマン。,TV,Manga,25.0,8.17,2010-10-02T00:00:00+00:00,2011-04-02T00:00:00+00:00
+468,38088,Digimon Adventure: Last Evolution Kizuna,デジモンアドベンチャー LAST EVOLUTION 絆,Movie,Original,1.0,8.17,2020-02-21T00:00:00+00:00,
+469,1519,Black Lagoon: The Second Barrage,BLACK LAGOON The Second Barrage,TV,Manga,12.0,8.17,2006-10-03T00:00:00+00:00,2006-12-19T00:00:00+00:00
+470,40911,Yuukoku no Moriarty,憂国のモリアーティ,TV,Manga,11.0,8.17,2020-10-11T00:00:00+00:00,2020-12-20T00:00:00+00:00
+471,49596,Blue Lock,ブルーロック,TV,Manga,24.0,8.17,2022-10-09T00:00:00+00:00,2023-03-26T00:00:00+00:00
+472,558,Major S2,メジャー (第2シリーズ),TV,Manga,26.0,8.17,2005-12-10T00:00:00+00:00,2006-06-10T00:00:00+00:00
+473,42894,Natsume Yuujinchou: Ishi Okoshi to Ayashiki Raihousha,夏目友人帳 石起こしと怪しき来訪者,Movie,Manga,1.0,8.17,2021-01-16T00:00:00+00:00,
+474,18,Initial D Fourth Stage,頭文字〈イニシャル〉D FOURTH STAGE,TV,Manga,24.0,8.17,2004-04-17T00:00:00+00:00,2006-02-18T00:00:00+00:00
+475,58913,Hikaru ga Shinda Natsu,光が死んだ夏,TV,Web manga,12.0,8.16,2025-07-06T00:00:00+00:00,2025-09-21T00:00:00+00:00
+476,962,Aria the Natural,ARIA The NATURAL,TV,Manga,26.0,8.16,2006-04-03T00:00:00+00:00,2006-09-25T00:00:00+00:00
+477,853,Ouran Koukou Host Club,桜蘭高校ホスト部,TV,Manga,26.0,8.16,2006-04-05T00:00:00+00:00,2006-09-27T00:00:00+00:00
+478,1889,Higurashi no Naku Koro ni Kai,ひぐらしのなく頃に解,TV,Visual novel,24.0,8.16,2007-07-06T00:00:00+00:00,2007-12-18T00:00:00+00:00
+479,49052,Ao Ashi,アオアシ,TV,Manga,24.0,8.16,2022-04-09T00:00:00+00:00,2022-09-24T00:00:00+00:00
+480,49909,Kotarou wa Hitorigurashi,コタローは1人暮らし,ONA,Manga,10.0,8.16,2022-03-10T00:00:00+00:00,
+481,47,Akira,AKIRA（アキラ）,Movie,Manga,1.0,8.16,1988-07-16T00:00:00+00:00,
+482,56215,Yi Nian Yong Heng 3rd Season,一念永恒 第三季,ONA,Novel,59.0,8.15,2024-07-03T00:00:00+00:00,2025-07-22T00:00:00+00:00
+483,44042,Holo no Graffiti,ホロのぐらふぃてぃ,ONA,Other,,8.15,2019-05-05T00:00:00+00:00,
+484,1430,Lupin III: Cagliostro no Shiro,ルパン三世 カリオストロの城,Movie,Manga,1.0,8.15,1979-12-15T00:00:00+00:00,
+485,25537,Fate/stay night Movie: Heaven's Feel - I. Presage Flower,劇場版「Fate/stay night [Heaven's Feel] Ⅰ.presage flower」,Movie,Visual novel,1.0,8.15,2017-10-14T00:00:00+00:00,
+486,48549,Dr. Stone: New World,Dr.STONE NEW WORLD,TV,Manga,11.0,8.15,2023-04-06T00:00:00+00:00,2023-06-15T00:00:00+00:00
+487,49521,Non Non Biyori Nonstop: Bukatsu wo Ganbatta,のんのんびより のんすとっぷ 部活をがんばった,OVA,Manga,1.0,8.15,2022-03-23T00:00:00+00:00,
+488,40852,Dr. Stone: Stone Wars,ドクターストーン STONE WARS,TV,Manga,11.0,8.15,2021-01-14T00:00:00+00:00,2021-03-25T00:00:00+00:00
+489,50709,Lycoris Recoil,リコリス・リコイル,TV,Original,13.0,8.15,2022-07-02T00:00:00+00:00,2022-09-24T00:00:00+00:00
+490,48736,Sono Bisque Doll wa Koi wo Suru,その着せ替え人形は恋をする,TV,Manga,12.0,8.15,2022-01-09T00:00:00+00:00,2022-03-27T00:00:00+00:00
+491,54856,Horimiya: Piece,ホリミヤ -piece-,TV,Manga,13.0,8.14,2023-07-01T00:00:00+00:00,2023-09-23T00:00:00+00:00
+492,38481,Toaru Kagaku no Railgun T,とある科学の超電磁砲[レールガン]T,TV,Manga,25.0,8.14,2020-01-10T00:00:00+00:00,2020-09-25T00:00:00+00:00
+493,28675,Kyoukai no Kanata Movie 2: I'll Be Here - Mirai-hen,劇場版 境界の彼方 I'LL BE HERE 未来篇,Movie,Light novel,1.0,8.14,2015-04-25T00:00:00+00:00,
+494,3371,Ginga Eiyuu Densetsu Gaiden,銀河英雄伝説外伝／千億の星、千億の光,OVA,Novel,24.0,8.14,1998-02-09T00:00:00+00:00,1998-09-26T00:00:00+00:00
+495,3701,Kaiba,カイバ,TV,Original,12.0,8.14,2008-04-11T00:00:00+00:00,2008-07-25T00:00:00+00:00
+496,30503,Noragami Aragoto,ノラガミ ARAGOTO,TV,Manga,13.0,8.14,2015-10-03T00:00:00+00:00,2015-12-26T00:00:00+00:00
+497,721,Princess Tutu,プリンセスチュチュ,TV,Original,38.0,8.14,2002-08-16T00:00:00+00:00,2003-05-23T00:00:00+00:00
+498,34572,Black Clover,ブラッククローバー,TV,Manga,170.0,8.14,2017-10-03T00:00:00+00:00,2021-03-30T00:00:00+00:00
+499,37430,Tensei shitara Slime Datta Ken,転生したらスライムだった件,TV,Manga,24.0,8.14,2018-10-02T00:00:00+00:00,2019-03-19T00:00:00+00:00
+500,59841,Ore dake Level Up na Ken: ReAwakening,俺だけレベルアップな件 -ReAwakening-,Movie,Web manga,1.0,8.13,2024-11-29T00:00:00+00:00,
